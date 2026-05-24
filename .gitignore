@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+dist/
+
+# Variables de entorno con llaves privadas (como tu API Key de Gemini)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
